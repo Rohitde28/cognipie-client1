@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register – Calidesi Network</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Hind:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .auth-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--cream); padding: 40px 20px; position: relative; overflow-x: hidden; }
+    .auth-page::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top left, rgba(255,107,26,0.08) 0%, transparent 50%), radial-gradient(ellipse at bottom right, rgba(26,122,60,0.06) 0%, transparent 50%); z-index: 0; }
+    .auth-container { background: white; border-radius: 24px; padding: 50px 40px; max-width: 520px; width: 100%; box-shadow: 0 15px 45px rgba(0,0,0,0.06); position: relative; z-index: 1; border: 1.5px solid #eee; }
+    .auth-header { text-align: center; margin-bottom: 30px; }
+    .auth-logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; margin-bottom: 24px; }
+    .auth-logo img { width: 50px; height: 50px; object-fit: contain; }
+    .auth-logo .brand { font-family: 'Baloo 2', cursive; font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
+    .auth-logo .brand .cali { color: var(--navy); }
+    .auth-logo .brand .desi { color: var(--saffron); }
+    .auth-container h2 { font-size: 28px; color: var(--navy); margin-bottom: 8px; }
+    .auth-container p.sub { font-size: 15px; color: var(--gray-dark); }
+    .social-login { display: flex; gap: 12px; margin-bottom: 24px; }
+    .social-login-btn { flex: 1; padding: 12px; border: 1.5px solid #eee; border-radius: 50px; background: white; cursor: pointer; font-size: 14.5px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 10px; transition: all 0.2s; color: var(--text); }
+    .social-login-btn:hover { border-color: var(--saffron); background: var(--saffron-pale); color: var(--saffron); }
+    .divider-or { text-align: center; color: var(--gray); font-size: 13.5px; margin: 20px 0; position: relative; }
+    .divider-or::before, .divider-or::after { content: ''; position: absolute; top: 50%; width: 42%; height: 1px; background: #eee; }
+    .divider-or::before { left: 0; } .divider-or::after { right: 0; }
+    .form-row { margin-bottom: 20px; text-align: left; width: 100%; box-sizing: border-box; }
+    .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; width: 100%; box-sizing: border-box; }
+    .form-row label { display: block; font-size: 13px; font-weight: 600; color: var(--navy-mid); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .form-row input, .form-row select { width: 100%; padding: 14px 20px; border: 1.5px solid #e0e0e0; border-radius: 50px; font-family: 'Hind', sans-serif; font-size: 15px; outline: none; color: var(--text); transition: border-color 0.2s; background: white; box-sizing: border-box; }
+    .form-row input:focus, .form-row select:focus { border-color: var(--saffron); box-shadow: 0 0 0 4px rgba(255,107,26,0.1); }
+    .btn-submit { width: 100%; padding: 16px; background: linear-gradient(135deg, var(--saffron), var(--gold)); color: white; border: none; border-radius: 50px; font-family: 'Baloo 2', cursive; font-size: 18px; font-weight: 800; cursor: pointer; margin-top: 10px; box-shadow: 0 4px 15px rgba(255,107,26,0.3); transition: all 0.2s; box-sizing: border-box; }
+    .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255,107,26,0.4); }
+    .auth-footer { margin-top: 24px; text-align: center; font-size: 15px; color: var(--gray-dark); }
+    .auth-footer a { color: var(--navy); font-weight: 700; text-decoration: none; transition: color 0.2s; }
+    .auth-footer a:hover { color: var(--saffron); }
+    .back-link { display: inline-flex; align-items: center; gap: 8px; color: var(--gray); text-decoration: none; font-size: 14.5px; font-weight: 600; margin-top: 24px; transition: color 0.2s; justify-content: center; width: 100%; }
+    .back-link:hover { color: var(--navy); }
+  </style>
+</head>
+<body>
+
+<div class="auth-page">
+  <div class="auth-container fade-in-up">
+    <div class="auth-header">
+      <a href="index.html" class="auth-logo">
+        <img src="assets/images/logo.png" alt="CaliDesi Logo" />
+        <span class="brand"><span class="cali">Cali</span><span class="desi">Desi</span></span>
+      </a>
+      <h2>Register Account</h2>
+      <p class="sub">Join North America's premier Desi network</p>
+    </div>
+
+    <form>
+      <div class="form-row-2">
+        <div class="form-row">
+          <label>First Name</label>
+          <input type="text" placeholder="John" required />
+        </div>
+        <div class="form-row">
+          <label>Last Name</label>
+          <input type="text" placeholder="Doe" required />
+        </div>
+      </div>
+      <div class="form-row">
+        <label>Corporate Email</label>
+        <input type="email" placeholder="name@enterprise.com" required />
+      </div>
+      <div class="form-row">
+        <label>Account Type</label>
+        <select required>
+          <option value="" disabled selected>Select Classification</option>
+          <option>Professional / Candidate (Seeking Jobs)</option>
+          <option>Enterprise / Employer (Providing Jobs)</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label>Password</label>
+        <input type="password" placeholder="Create a strong password" required />
+      </div>
+      <button type="submit" class="btn-submit">Register Account</button>
+    </form>
+
+    <div class="auth-footer">
+      Already have credentials? <a href="login.html">Sign In</a>
+    </div>
+
+    <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+  </div>
+</div>
+
+<script>
+  document.querySelectorAll('.fade-in-up').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    setTimeout(() => {
+      el.style.transition = 'all 0.6s ease';
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+    }, 100);
+  });
+</script>
+
+</body>
+</html>

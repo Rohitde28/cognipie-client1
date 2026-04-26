@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calidesi – Premier Network for Desi Professionals in North America</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Hind:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  
+  <!-- Google Translate (Hidden UI, triggered via custom dropdown) -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,pa,fr,es',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+    
+    function changeLanguage(langCode) {
+      const selectField = document.querySelector(".goog-te-combo");
+      if (selectField) {
+        selectField.value = langCode;
+        selectField.dispatchEvent(new Event('change'));
+      }
+    }
+  </script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</head>
+<body>
+
+<!-- ─── SLEEK LOADER ─── -->
+<div id="loader">
+  <div class="loader-content">
+    <div class="loader-logo">
+      <span class="cali">Cali</span><span class="desi">Desi</span>
+    </div>
+    <div class="loader-spinner"></div>
+    <p class="loader-text">Loading premium opportunities...</p>
+  </div>
+</div>
+
+<!-- Hidden Google Translate Element -->
+<div id="google_translate_element"></div>
+
+<!-- ─── TOP BAR ─── -->
+<div class="top-bar">
+  <div class="inner">
+    <div class="left">
+      <span><i class="fas fa-phone-alt"></i> +1 (469) 502-0637</span>
+      <span><i class="fas fa-envelope"></i> contact@calidesi.com</span>
+    </div>
+    <div class="right">
+      <div class="custom-lang-selector">
+        <button class="custom-lang-btn"><i class="fas fa-globe"></i> Translate Page <i class="fas fa-chevron-down" style="font-size:10px"></i></button>
+        <div class="custom-lang-menu">
+          <a href="javascript:void(0)" onclick="changeLanguage('en')">English</a>
+          <a href="javascript:void(0)" onclick="changeLanguage('pa')">ਪੰਜਾਬੀ</a>
+          <a href="javascript:void(0)" onclick="changeLanguage('fr')">Français</a>
+          <a href="javascript:void(0)" onclick="changeLanguage('es')">Español</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── HEADER ─── -->
+<header>
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <img src="assets/images/logo.png" alt="CaliDesi Logo" class="logo-img" />
+      <div class="logo-text">
+        <div class="brand-container"><span class="brand"><span class="cali">Cali</span><span class="desi">Desi</span></span></div>
+        <span class="tagline">Community. Careers. Growth.</span>
+      </div>
+    </a>
+    <nav>
+      <a href="#listings">View Listings</a>
+      <a href="login.html" class="btn-login">Sign In</a>
+      <a href="#post-form" class="btn-post">Publish Listing</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ─── TICKER ─── -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <div class="ticker-track">
+      <span class="ticker-item"><span class="dot"></span> 🆕 Commercial Transport Operator needed in Brampton, ON – $32/hr</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Tech Enterprise hiring Senior Engineers in Fremont, CA</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Logistics Coordinator – Toronto, ON</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Framing Contractor required for project – Surrey, BC</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Retail Operations Manager – Edison, NJ – Immediate Start</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Real Estate Associate – Vancouver, BC</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Independent Courier Driver – San Jose, CA</span>
+      <!-- Duplicate for infinite scroll -->
+      <span class="ticker-item"><span class="dot"></span> 🆕 Commercial Transport Operator needed in Brampton, ON – $32/hr</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Tech Enterprise hiring Senior Engineers in Fremont, CA</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Logistics Coordinator – Toronto, ON</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Framing Contractor required for project – Surrey, BC</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Retail Operations Manager – Edison, NJ – Immediate Start</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Real Estate Associate – Vancouver, BC</span>
+      <span class="ticker-item"><span class="dot"></span> 🆕 Independent Courier Driver – San Jose, CA</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── HERO ─── -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>🌟</span> North America's Premier Desi Network
+      </div>
+      <h1>Unlock Career &amp; Business<br/>Opportunities in the <span class="highlight">Desi Community</span></h1>
+      <p>Connect with thousands of verified employers, skilled professionals, and local enterprises across the United States and Canada.</p>
+
+      <div class="hero-search-box">
+        <div class="field">
+          <i class="fas fa-briefcase"></i>
+          <input type="text" placeholder="Job title, skill, or enterprise…" />
+        </div>
+        <div class="divider"></div>
+        <div class="field">
+          <i class="fas fa-map-marker-alt"></i>
+          <select>
+            <option>All Regions</option>
+            <optgroup label="🇨🇦 Canada">
+              <option>Toronto, ON</option>
+              <option>Brampton, ON</option>
+              <option>Vancouver, BC</option>
+              <option>Surrey, BC</option>
+            </optgroup>
+            <optgroup label="🇺🇸 USA">
+              <option>Fremont, CA</option>
+              <option>Silicon Valley, CA</option>
+              <option>Edison, NJ</option>
+              <option>New York, NY</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="divider"></div>
+        <div class="field">
+          <i class="fas fa-layer-group"></i>
+          <select>
+            <option>All Sectors</option>
+            <option>Logistics & Transport</option>
+            <option>Technology & Engineering</option>
+            <option>Hospitality & Culinary</option>
+            <option>Construction & Trades</option>
+            <option>Healthcare</option>
+            <option>Retail & Operations</option>
+          </select>
+        </div>
+        <button class="hero-search-btn"><i class="fas fa-search"></i> Discover</button>
+      </div>
+
+      <div class="hero-tags">
+        <span>Popular Sectors:</span>
+        <a href="#">Commercial Transport</a>
+        <a href="#">Software Engineering</a>
+        <a href="#">Culinary Arts</a>
+        <a href="#">Logistics</a>
+        <a href="#">Real Estate</a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <h3>Network Analytics</h3>
+      <div class="stat-row">
+        <div class="stat-item"><div class="num">1,200+</div><div class="lbl">Active Listings</div></div>
+        <div class="stat-item"><div class="num">8,500+</div><div class="lbl">Professionals</div></div>
+      </div>
+      <div class="stat-row">
+        <div class="stat-item"><div class="num">450+</div><div class="lbl">Enterprises</div></div>
+        <div class="stat-item"><div class="num">100%</div><div class="lbl">Verified Partners</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CATEGORIES ─── -->
+<section class="categories-section pattern-bg">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="pill">Explore Sectors</div>
+      <h2>Discover Opportunities by Industry</h2>
+      <p>Premium roles and services curated for the Desi diaspora</p>
+    </div>
+    <div class="categories-grid">
+      <a class="cat-card" href="#listings-section" data-industry="logistics">
+        <div class="cat-icon"><i class="fas fa-truck" style="color:var(--saffron)"></i></div>
+        <div class="cat-name">Logistics & Transport</div>
+        <div class="cat-count">482 listings</div>
+      </a>
+      <a class="cat-card" href="#listings-section" data-industry="it">
+        <div class="cat-icon"><i class="fas fa-laptop-code" style="color:#0063cc"></i></div>
+        <div class="cat-name">Technology & IT</div>
+        <div class="cat-count">631 listings</div>
+      </a>
+      <a class="cat-card" href="#listings-section" data-industry="retail">
+        <div class="cat-icon"><i class="fas fa-utensils" style="color:#d93025"></i></div>
+        <div class="cat-name">Culinary & Hospitality</div>
+        <div class="cat-count">274 listings</div>
+      </a>
+      <a class="cat-card" href="#listings-section" data-industry="construction">
+        <div class="cat-icon"><i class="fas fa-hard-hat" style="color:#b07a00"></i></div>
+        <div class="cat-name">Construction & Trades</div>
+        <div class="cat-count">319 listings</div>
+      </a>
+      <a class="cat-card" href="#listings-section" data-industry="healthcare">
+        <div class="cat-icon"><i class="fas fa-heartbeat" style="color:#c0392b"></i></div>
+        <div class="cat-name">Healthcare</div>
+        <div class="cat-count">185 listings</div>
+      </a>
+      <a class="cat-card" href="#listings-section" data-industry="retail">
+        <div class="cat-icon"><i class="fas fa-store" style="color:var(--green)"></i></div>
+        <div class="cat-name">Retail & Operations</div>
+        <div class="cat-count">206 listings</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── LISTINGS ─── -->
+<section class="listings-section" id="listings-section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="pill">Curated Opportunities</div>
+      <h2>Premium Listings Near You</h2>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab(this,'jobs')">💼 Careers (1,200+)</button>
+      <button class="tab-btn" onclick="switchTab(this,'services')">🛠️ Services (450+)</button>
+      <button class="tab-btn" onclick="switchTab(this,'businesses')">🏪 Enterprises (300+)</button>
+    </div>
+
+    <div class="listings-layout">
+      <!-- Filter Sidebar -->
+      <aside class="filter-sidebar">
+        <h3><i class="fas fa-sliders-h"></i> Refine Search</h3>
+
+        <div class="filter-group">
+          <label class="group-lbl">Region</label>
+          <select id="filter-region">
+            <option value="all">All North America</option>
+            <option value="toronto">Toronto Metro, ON</option>
+            <option value="vancouver">Vancouver Metro, BC</option>
+            <option value="silicon">Silicon Valley, CA</option>
+            <option value="newyork">New York Metro, NY</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label class="group-lbl">Industry / Sector</label>
+          <select id="filter-sector">
+            <option value="all">All Sectors</option>
+            <option value="logistics">Transportation & Logistics</option>
+            <option value="it">IT & Software</option>
+            <option value="finance">Finance & Accounting</option>
+            <option value="construction">Construction & Trades</option>
+            <option value="healthcare">Healthcare</option>
+            <option value="retail">Retail & Operations</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label class="group-lbl">Engagement Type</label>
+          <div class="checkbox-list">
+            <label><input type="checkbox" checked /> Full-Time</label>
+            <label><input type="checkbox" /> Part-Time</label>
+            <label><input type="checkbox" /> Contract / 1099</label>
+            <label><input type="checkbox" /> Remote</label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="group-lbl">Experience Level</label>
+          <div class="checkbox-list">
+            <label><input type="checkbox" checked /> Mid-Level (3-5 yrs)</label>
+            <label><input type="checkbox" /> Senior / Executive</label>
+          </div>
+        </div>
+        <button class="btn-filter" id="apply-filters-btn"><i class="fas fa-search"></i> Apply Filters</button>
+      </aside>
+
+      <!-- Job Cards -->
+      <div class="jobs-list" id="jobs-list">
+        <div class="sort-bar">
+          <span>Displaying <strong>1,200+</strong> premium results</span>
+          <select>
+            <option>Sort: Highest Relevance</option>
+            <option>Sort: Most Recent</option>
+          </select>
+        </div>
+
+        <!-- Card 1 -->
+        <div class="job-card featured" data-type="career" data-sector="logistics">
+          <div class="card-top">
+            <div class="company-logo">📈</div>
+            <div class="job-info">
+              <h4>B2B Supply Chain Manager</h4>
+              <div class="company-name">Desi Enterprise Logistics • Brampton, ON</div>
+              <div class="job-badges">
+                <span class="badge badge-featured">⭐ Premium Placement</span>
+                <span class="badge badge-urgent">🔥 High Priority</span>
+                <span class="badge badge-type">Full-Time</span>
+              </div>
+            </div>
+          </div>
+          <div class="job-meta">
+            <div class="meta-item"><i class="fas fa-map-marker-alt"></i> Brampton, ON</div>
+            <div class="meta-item"><i class="fas fa-clock"></i> Published today</div>
+            <div class="meta-item"><i class="fas fa-briefcase"></i> 5+ yrs experience</div>
+          </div>
+          <p class="job-desc">Seeking a highly experienced Supply Chain Manager to oversee North American enterprise logistics. Comprehensive benefits package and corporate equity available for qualified professionals.</p>
+          <div class="card-bottom">
+            <div class="salary">$95K–$120K <span>/ yr</span></div>
+            <div class="card-actions">
+              <button class="btn-save"><i class="far fa-bookmark"></i></button>
+              <button class="btn-apply">Submit Application →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="job-card" data-type="career" data-sector="it">
+          <div class="card-top">
+            <div class="company-logo">💻</div>
+            <div class="job-info">
+              <h4>Senior Full Stack Engineer</h4>
+              <div class="company-name">TechSardar Solutions • Silicon Valley, CA</div>
+              <div class="job-badges">
+                <span class="badge badge-new">🆕 New</span>
+                <span class="badge badge-type">Hybrid</span>
+              </div>
+            </div>
+          </div>
+          <div class="job-meta">
+            <div class="meta-item"><i class="fas fa-map-marker-alt"></i> San Jose / Remote</div>
+            <div class="meta-item"><i class="fas fa-clock"></i> Published 4 hours ago</div>
+            <div class="meta-item"><i class="fas fa-briefcase"></i> 5+ yrs experience</div>
+          </div>
+          <p class="job-desc">Join a fast-growing tech enterprise. We are looking for engineers experienced in React, Node.js, and AWS infrastructure to scale our platform globally. Comprehensive equity package included.</p>
+          <div class="card-bottom">
+            <div class="salary">$130K–$160K <span>/ yr</span></div>
+            <div class="card-actions">
+              <button class="btn-save"><i class="far fa-bookmark"></i></button>
+              <button class="btn-apply">Submit Application →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="job-card" data-type="service" data-sector="construction">
+          <div class="card-top">
+            <div class="company-logo">🏗️</div>
+            <div class="job-info">
+              <h4>Lead Framing Contractor</h4>
+              <div class="company-name">Singh &amp; Sons Construction • Mississauga, ON</div>
+              <div class="job-badges">
+                <span class="badge badge-type">Contract</span>
+              </div>
+            </div>
+          </div>
+          <div class="job-meta">
+            <div class="meta-item"><i class="fas fa-map-marker-alt"></i> Mississauga, ON</div>
+            <div class="meta-item"><i class="fas fa-clock"></i> Published 2 days ago</div>
+            <div class="meta-item"><i class="fas fa-briefcase"></i> 4+ yrs experience</div>
+          </div>
+          <p class="job-desc">Commercial construction crew hiring immediately. Experience with Canadian structural building codes required. Consistent, high-value project pipeline year-round for established professionals.</p>
+          <div class="card-bottom">
+            <div class="salary">$35–$45 <span>/ hr</span></div>
+            <div class="card-actions">
+              <button class="btn-save"><i class="far fa-bookmark"></i></button>
+              <button class="btn-apply">Submit Application →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pagination">
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn">…</button>
+          <button class="page-btn">12</button>
+          <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <!-- No Listings Message (Hidden by default) -->
+        <div id="no-listings-msg" style="display: none; text-align: center; padding: 60px 20px; background: white; border-radius: 18px; border: 1.5px solid #eee;">
+          <i class="fas fa-search" style="font-size: 40px; color: #ddd; margin-bottom: 15px;"></i>
+          <h3 style="color: var(--navy); font-family: 'Baloo 2', cursive; font-size: 22px; margin-bottom: 8px;">No listings found</h3>
+          <p style="color: var(--gray-dark); font-size: 15px;">Try adjusting your filters or search criteria to find what you're looking for.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── POST A JOB ─── -->
+<section class="post-cta" id="post-form">
+  <div class="post-cta-inner">
+    <div class="post-cta-text">
+      <div class="kicker"><i class="fas fa-building" style="color: white; font-size: 18px;"></i> For Enterprises &amp; Business Owners</div>
+      <h2>Recruit Top Talent from the Desi Community</h2>
+      <p>Publish your professional opportunities and connect instantly with qualified candidates across North America. Experience a streamlined, high-quality hiring process.</p>
+      <br/>
+      <ul style="color:rgba(255,255,255,0.9);list-style:none;display:flex;flex-direction:column;gap:10px;font-size:16px;">
+        <li><i class="fas fa-check-circle" style="color:var(--gold-light);margin-right:8px;"></i> Access a specialized, high-intent talent pool</li>
+        <li><i class="fas fa-check-circle" style="color:var(--gold-light);margin-right:8px;"></i> Advanced regional and sector filtering</li>
+        <li><i class="fas fa-check-circle" style="color:var(--gold-light);margin-right:8px;"></i> Verified enterprise credentialing</li>
+        <li><i class="fas fa-check-circle" style="color:var(--gold-light);margin-right:8px;"></i> Premium visibility options</li>
+      </ul>
+    </div>
+
+    <div style="background: white; border-radius: 24px; padding: 40px; text-align: center; max-width: 400px; box-shadow: 0 20px 60px rgba(0,0,0,0.2);">
+      <div style="width: 64px; height: 64px; background: var(--saffron-pale); color: var(--saffron); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; margin: 0 auto 20px;">
+        <i class="fas fa-lock"></i>
+      </div>
+      <h3 style="font-family: 'Baloo 2', cursive; font-size: 24px; color: var(--navy); margin-bottom: 10px;">Enterprise Portal</h3>
+      <p style="color: var(--gray-dark); margin-bottom: 24px; font-size: 15px; line-height: 1.5;">Secure authentication is required to publish listings and manage candidates.</p>
+      <a href="login.html" class="btn-submit" style="display: inline-block; text-decoration: none;">Sign In to Publish</a>
+      <div style="margin-top: 18px; font-size: 14.5px; color: var(--gray);">
+        New enterprise? <a href="signup.html" style="color: var(--saffron); font-weight: 600; text-decoration: none; transition: 0.2s;">Register Account</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TRUSTED EMPLOYERS ─── -->
+<section class="employers-section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="pill">Verified Enterprises</div>
+      <h2>Trusted by Industry Leaders</h2>
+      <p>Hundreds of premier Desi-owned enterprises actively recruiting on Calidesi</p>
+    </div>
+    <div class="employers-grid">
+      <div class="employer-card"><div class="employer-logo">🚛</div><div class="employer-info"><div class="name">Desi Express</div><div class="jobs">12 openings</div></div></div>
+      <div class="employer-card"><div class="employer-logo">💻</div><div class="employer-info"><div class="name">TechSardar</div><div class="jobs">8 openings</div></div></div>
+      <div class="employer-card"><div class="employer-logo">🏗️</div><div class="employer-info"><div class="name">Singh &amp; Sons</div><div class="jobs">5 openings</div></div></div>
+      <div class="employer-card"><div class="employer-logo">🏥</div><div class="employer-info"><div class="name">CarePlus Clinics</div><div class="jobs">7 openings</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── HOW IT WORKS ─── -->
+<section class="how-section pattern-bg">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="pill">Streamlined Process</div>
+      <h2>How Calidesi Works</h2>
+      <p>Connect with high-value opportunities in four simple steps</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-number">1</div>
+        <h4>Register Account</h4>
+        <p>Register as a professional or verified enterprise. Detail your expertise and industry requirements.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">2</div>
+        <h4>Discover / Publish</h4>
+        <p>Access our curated database of premium North American listings or publish your own requirements.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">3</div>
+        <h4>Direct Engagement</h4>
+        <p>Communicate securely through our platform to negotiate terms and interview candidates.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">4</div>
+        <h4>Achieve Milestones</h4>
+        <p>Finalize contracts and elevate your career or enterprise with the support of the Desi network.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIALS ─── -->
+<section class="testimonials-section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="pill">Success Stories</div>
+      <h2>Voices from Our Network</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Calidesi streamlined my search for reliable long-haul contracts. Working with a network that understands trans-border logistics is a game-changer."</p>
+        <div class="testi-author">
+          <img src="assets/images/testimonial_trucker.png" class="testi-img" alt="Balwinder Singh" />
+          <div class="author-info"><div class="name">Balwinder Singh</div><div class="location">Brampton, ON 🇨🇦</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"As an independent contractor, acquiring consistent clientele is vital. This platform connected me with local businesses seeking trusted infrastructure support."</p>
+        <div class="testi-author">
+          <img src="assets/images/testimonial_plumber.png" class="testi-img" alt="Amandeep Grewal" />
+          <div class="author-info"><div class="name">Amandeep Grewal</div><div class="location">Surrey, BC 🇨🇦</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Sourcing specialized framing crews for large-scale developments was previously a bottleneck. Calidesi provided immediate access to vetted, professional teams."</p>
+        <div class="testi-author">
+          <img src="assets/images/testimonial_contractor.png" class="testi-img" alt="Rajesh Kumar" />
+          <div class="author-info"><div class="name">Rajesh Kumar</div><div class="location">Edison, NJ 🇺🇸</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── NEWSLETTER SECTION ─── -->
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <h2>Subscribe to Calidesi Insights</h2>
+    <p>Get the latest enterprise opportunities, industry trends, and community news delivered securely to your inbox.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Enter your corporate email address" required />
+      <button type="submit">Subscribe Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo">
+        <img src="assets/images/logo.png" style="width:44px; height:44px; object-fit:contain;" alt="CaliDesi Logo" />
+        <div class="logo-text">
+          <span class="brand">CaliDesi</span>
+          <span class="tagline">Community. Careers. Growth.</span>
+        </div>
+      </div>
+      <p>The premier network bridging the Desi and Indian diaspora with exceptional career and enterprise opportunities across North America.</p>
+      <div class="footer-social">
+        <a class="social-btn" href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a class="social-btn" href="#"><i class="fab fa-twitter"></i></a>
+        <a class="social-btn" href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Platform</h4>
+      <ul>
+        <li><a href="#listings">View Listings</a></li>
+        <li><a href="#post-form">Publish Listing</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="imprint.html">Imprint</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-inner" style="padding-top:0;padding-bottom:0;">
+    <div class="footer-bottom">
+      <span>© 2026 Calidesi. All rights reserved.</span>
+      <span class="flag">🇺🇸 🇨🇦 🇮🇳</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  window.addEventListener('load', () => {
+    const loader = document.getElementById('loader');
+    setTimeout(() => {
+      loader.classList.add('fade-out');
+      setTimeout(() => {
+        loader.style.display = 'none';
+        document.body.classList.add('loaded');
+      }, 500);
+    }, 4000);
+  });
+
+  // Frontend Filter Logic
+  let currentTab = 'career';
+
+  window.switchTab = function(btn, tab) {
+    document.querySelectorAll('.tab-btn').forEach(t => t.classList.remove('active'));
+    if(btn) btn.classList.add('active');
+    currentTab = tab;
+    applyFilters();
+  };
+
+  function applyFilters() {
+    const jobs = document.querySelectorAll('.job-card');
+    const noMsg = document.getElementById('no-listings-msg');
+    const pagination = document.querySelector('.pagination');
+    const sectorFilter = document.getElementById('filter-sector').value;
+    
+    let visibleCount = 0;
+    
+    jobs.forEach(job => {
+      const typeMatches = job.getAttribute('data-type') === currentTab;
+      const sectorMatches = sectorFilter === 'all' || job.getAttribute('data-sector') === sectorFilter;
+      
+      if (typeMatches && sectorMatches) {
+        job.style.display = 'block';
+        visibleCount++;
+      } else {
+        job.style.display = 'none';
+      }
+    });
+    
+    if (visibleCount === 0) {
+      if (pagination) pagination.style.display = 'none';
+      noMsg.style.display = 'block';
+    } else {
+      if (pagination) pagination.style.display = 'flex';
+      noMsg.style.display = 'none';
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const filterBtn = document.getElementById('apply-filters-btn');
+    if (filterBtn) {
+      filterBtn.addEventListener('click', applyFilters);
+    }
+    
+    // Category click logic
+    document.querySelectorAll('.cat-card').forEach(card => {
+      card.addEventListener('click', (e) => {
+        // e.preventDefault();
+        const industry = card.getAttribute('data-industry');
+        document.getElementById('filter-sector').value = industry;
+        
+        // Scroll to listings
+        document.getElementById('listings-section').scrollIntoView({ behavior: 'smooth' });
+        
+        // Switch to careers tab by default and filter
+        switchTab(document.querySelector('.tab-btn'), 'career');
+      });
+    });
+
+    // Initialize with default filters
+    applyFilters();
+  });
+
+  // Smooth scroll for all hash links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const targetId = this.getAttribute('href');
+      if(targetId === '#') return;
+      const targetElement = document.querySelector(targetId);
+      if(targetElement) {
+        e.preventDefault();
+        targetElement.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
