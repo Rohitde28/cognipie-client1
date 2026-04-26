@@ -81,8 +81,20 @@
       <a href="login.html" class="btn-login">Sign In</a>
       <a href="#post-form" class="btn-post">Publish Listing</a>
     </nav>
+    <!-- Hamburger button (mobile only) -->
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
+
+<!-- ─── MOBILE NAV OVERLAY ─── -->
+<div class="mobile-nav-overlay" id="mobile-nav-overlay" role="dialog" aria-modal="true">
+  <button class="mob-nav-close" id="mob-nav-close" aria-label="Close menu">✕</button>
+  <a href="#listings" id="mob-link-listings">View Listings</a>
+  <a href="login.html" class="mob-btn-login">Sign In</a>
+  <a href="#post-form" class="mob-btn-post">Publish Listing</a>
+</div>
 
 <!-- ─── TICKER ─── -->
 <div class="ticker">
@@ -660,6 +672,48 @@
       }
     });
   });
+
+  // ─── TASK 14: HAMBURGER TOGGLE ───
+  const hamburger = document.getElementById('nav-hamburger');
+  const mobileOverlay = document.getElementById('mobile-nav-overlay');
+  const mobClose = document.getElementById('mob-nav-close');
+
+  function openMobileNav() {
+    hamburger.classList.add('open');
+    mobileOverlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMobileNav() {
+    hamburger.classList.remove('open');
+    mobileOverlay.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  hamburger.addEventListener('click', openMobileNav);
+  mobClose.addEventListener('click', closeMobileNav);
+  mobileOverlay.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobileNav));
+
+  // ─── TASK 15: SCROLL REVEAL ───
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.cat-card, .job-card, .step-card, .testi-card, .employer-card').forEach((el, i) => {
+    el.classList.add('reveal');
+    if (i % 4 === 1) el.classList.add('reveal-delay-1');
+    if (i % 4 === 2) el.classList.add('reveal-delay-2');
+    if (i % 4 === 3) el.classList.add('reveal-delay-3');
+    revealObserver.observe(el);
+  });
+
+  // ─── PREMIUM MOUSE PARALLAX (desktop only) ───
+  if (window.innerWidth > 768) {
+    document.addEventListener('mousemove', (e) => {
+      const hero = document.querySelector('.hero');
+      if (!hero) return;
+      const moveX = (e.clientX - window.innerWidth / 2) * 0.008;
+      const moveY = (e.clientY - window.innerHeight / 2) * 0.008;
+      hero.style.backgroundPosition = `calc(50% + ${moveX}px) calc(50% + ${moveY}px)`;
+    });
+  }
 </script>
 </body>
 </html>
